@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentify </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentify </h1>
+        
+        <div class="search-box">
+    <select id="topicInput">
+        <option value="technology">Technology</option>
+        <option value="business">Business</option>
+        <option value="science">Science</option>
+        <option value="health">Health</option>
+        <option value="sports">Sports</option>
+        <option value="entertainment">Entertainment</option>
+        <option value="general">General</option>
+    </select>
+    <select id="sentimentFilter">
+        <option value="All">Show All News</option>
+        <option value="Positive">Positive Only ✅</option>
+        <option value="Negative">Negative Only ❌</option>
+        <option value="Neutral">Neutral Only ℹ️</option>
+    </select>
+    
+    <button onclick="fetchNews()">Analyze News</button>
+</div>
+
+</div>
+        <div id="newsFeed" class="news-feed"></div>
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
